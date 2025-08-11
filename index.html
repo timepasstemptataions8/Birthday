@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Riya 🎉</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(to bottom right, #ffe6f0, #fffaf0);
+        color: #333;
+        text-align: center;
+        padding: 2rem;
+        overflow-x: hidden;
+      }
+      h1 {
+        font-family: "Great Vibes", cursive;
+        font-size: 3rem;
+        color: #ff4da6;
+        animation: fadeInDown 1.5s ease-out;
+      }
+      .letter {
+        max-width: 800px;
+        margin: 2rem auto;
+        background: #fff;
+        padding: 2rem;
+        border-radius: 16px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        text-align: left;
+        animation: fadeIn 2s ease-in;
+      }
+      .letter p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+      }
+      .photo-gallery {
+        margin: 2rem auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        animation: fadeInUp 2s ease-out;
+      }
+      .photo-gallery img {
+        width: 250px;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      .heart {
+        position: fixed;
+        top: -50px;
+        font-size: 24px;
+        color: #ff4da6;
+        animation: fall 8s linear infinite;
+        z-index: 10;
+        pointer-events: none;
+      }
+
+      #gift-box {
+        font-size: 80px;
+        cursor: pointer;
+        text-align: center;
+        margin: 40px auto;
+        animation: bounce 1s infinite;
+      }
+
+      @keyframes bounce {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-15px);
+        }
+      }
+
+      #surprise {
+        text-align: center;
+        background-color: #fff0f5;
+        padding: 20px;
+        border-radius: 20px;
+        margin-top: 20px;
+        animation: fadeIn 1s ease-in;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: scale(0.9);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      @keyframes fall {
+        0% {
+          transform: translateY(0) rotate(0deg);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(100vh) rotate(360deg);
+          opacity: 0;
+        }
+      }
+      .star {
+        position: fixed;
+        top: -20px;
+        color: #ffffcc;
+        font-size: 18px;
+        animation: floatStars 10s linear infinite;
+        pointer-events: none;
+        z-index: 5;
+      }
+
+      @keyframes floatStars {
+        0% {
+          transform: translateY(0) translateX(0);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(100vh) translateX(-30px);
+          opacity: 0;
+        }
+      }
+      .butterfly {
+        position: fixed;
+        top: -30px;
+        font-size: 28px;
+        animation: floatButterfly 12s linear infinite;
+        pointer-events: none;
+        z-index: 5;
+      }
+
+      @keyframes floatButterfly {
+        0% {
+          transform: translateY(0) translateX(0) rotate(0deg);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(100vh) translateX(30px) rotate(360deg);
+          opacity: 0;
+        }
+      }
+
+      #poem-container {
+        text-align: center;
+        margin-top: 80px;
+      }
+
+      #poem-container button {
+        font-size: 24px;
+        padding: 10px 20px;
+        background: pink;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        animation: pulse 2s infinite;
+      }
+
+      #poem-lines p {
+        font-size: 20px;
+        color: #d63384;
+        margin: 10px 0;
+        opacity: 0;
+        animation: fadeIn 1s forwards;
+      }
+
+      @keyframes pulse {
+        0% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.05);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+
+      @keyframes fadeIn {
+        to {
+          opacity: 1;
+        }
+      }
+
+      footer {
+        margin-top: 3rem;
+        font-size: 0.9rem;
+        color: #666;
+        animation: fadeIn 3s ease-in;
+      }
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+          transform: scale(0.95);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+      @keyframes fadeInDown {
+        0% {
+          opacity: 0;
+          transform: translateY(-20px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes fadeInUp {
+        0% {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <audio autoplay controls loop>
+      <!-- Heart Rain -->
+
+      <source src="birthday.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+    <div class="heart" style="left: 10%">❤️</div>
+    <div class="heart" style="left: 20%">💖</div>
+    <div class="heart" style="left: 30%">❤️</div>
+    <div class="heart" style="left: 40%">💘</div>
+    <div class="heart" style="left: 50%">💗</div>
+    <div class="heart" style="left: 60%">💝</div>
+    <div class="heart" style="left: 70%">💓</div>
+    <div class="heart" style="left: 80%">❤️</div>
+
+    <!-- Floating Stars -->
+    <div class="star" style="left: 5%">✨</div>
+    <div class="star" style="left: 15%">🌟</div>
+    <div class="star" style="left: 25%">✨</div>
+    <div class="star" style="left: 40%">🌟</div>
+    <div class="star" style="left: 60%">✨</div>
+    <div class="star" style="left: 75%">🌟</div>
+    <div class="star" style="left: 85%">✨</div>
+
+    <!-- Floating Butterflies -->
+    <div class="butterfly" style="left: 10%">🦋</div>
+    <div class="butterfly" style="left: 30%">🦋</div>
+    <div class="butterfly" style="left: 50%">🦋</div>
+    <div class="butterfly" style="left: 70%">🦋</div>
+    <div class="butterfly" style="left: 90%">🦋</div>
+
+    <h1>Happy Birthday Riya! 🎂❤️</h1>
+    <div class="letter">
+      <p>Dear Madam ji,</p>
+      <p>
+        Happy Birthday, My love! 🎉❤, baby, darling, cupcake, sweetheart, candy,
+        sleeping beauty, etc😁<br />
+        I don’t even know🤷‍♂🤔 where to begin... From being my friend for 4
+        beautiful years🙍‍♂🙍‍♀ to now being the most special👸 part of my
+        heart💓, you've truly changed my life in the best way. Even though it's
+        only been a month since we became "us👫👩‍❤‍💋‍👨," it feels like I've
+        known my person forever.
+      </p>
+      <p>
+        Your voice🗣, your smile😊, the way you talk about life—it all makes me
+        want to hold on to you tighter🫂 every day. I love talking to you,
+        sometimes even about nothing😐, just to hear you and feel close 🤗.
+      </p>
+      <p>
+        You're not just my girlfriend👸—you’re my peace🕊, my happiness😄, my
+        Riya🥰. One of the best people in my life, and I thank the universe for
+        you every single day.
+      </p>
+      <p>
+        I wish😕 I could be there today to celebrate with you, but my heart💖 is
+        right there by your side. I hope this day brings you the joy you always
+        bring to me. Happy Birthday, my love. 💫
+        <br />
+        Since you came in my life these last month was amongst the best months
+        on my life.. We shared a lot of beautiful time virtually together
+        sharing a lot of memories... With your this Birthday we are about to
+        complete our 1 month lovely journey ... How smoothly time runs when you
+        talks to me 🤪 even though we sometimes don’t have anything still there
+        is no boredom...
+
+        <br />
+        From saving your photos secretly 😅 , to demanding for your photos to
+        yourself 😁, we have came so farrrr... Gussa mat hona yrr😶‍🌫😶‍🌫😶‍🌫
+        <br />
+        Even though sometimes I don't have anything to talk or share with you
+        this doesn't mean I am bored of you, still I loves to feel that silent
+        presence of yours. Yah, I might not be the best person out there for you
+        but I will give my best to be the best for you.
+      </p>
+      <p>With all my heart,<br />Yours, Nitin 💖</p>
+    </div>
+    <div id="gift-box" onclick="openSurprise()">🎁</div>
+
+    <div id="surprise" style="display: none">
+      <h2>🎉 Surprise for You, Riya! 🎉</h2>
+      <p>
+        You're the most special person in my life. This is just a small gesture
+        to make you smile. 💖
+      </p>
+      <img
+        src="together.jpg"
+        alt="Surprise"
+        style="width: 200px; border-radius: 12px"
+      />
+    </div>
+    <div id="poem-container">
+      <button onclick="revealLine()">💖 Click Me for each line, Riya 💖</button>
+      <div id="poem-lines"></div>
+    </div>
+
+    <h2>📸 Your photos that I saved since years😁🤭🫣</h2>
+    <div class="photo-gallery">
+      <!-- Add photo URLs below -->
+      <img src="photo1.jpg" alt="Memory 1" />
+      <img src="photo2.jpg" alt="Memory 2" />
+      <img src="photo3.jpg" alt="Memory 3" />
+      <img src="photo4.jpg" alt="Memory 1" />
+      <img src="photo5.jpg" alt="Memory 2" />
+      <img src="photo6.jpg" alt="Memory 3" />
+      <img src="photo7.jpg" alt="Memory 3" />
+    </div>
+
+    <footer>Made with 💖 by Nitin</footer>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script>
+      // Auto confetti on load
+      window.onload = () => {
+        setTimeout(() => {
+          confetti({
+            particleCount: 200,
+            spread: 120,
+            origin: { y: 0.6 },
+          });
+        }, 800);
+      };
+
+      function openSurprise() {
+        document.getElementById("gift-box").style.display = "none";
+        document.getElementById("surprise").style.display = "block";
+      }
+
+      const lines = [
+        "From the very first text, I knew you were rare,",
+        "A spark in my heart, floating in the air.",
+        "Your smile is the sunrise I wait to see,",
+        "Even miles away, you're right here with me.",
+        "Your voice, a melody I replay every night,",
+        "Your love, the moon that makes my dark sky bright.",
+        "Happy Birthday Riya, my heart’s sweetest part,",
+        "This poem grows with each beat of my heart. 💗",
+      ];
+
+      let index = 0;
+
+      function revealLine() {
+        if (index < lines.length) {
+          const p = document.createElement("p");
+          p.innerText = lines[index];
+          document.getElementById("poem-lines").appendChild(p);
+          index++;
+        } else {
+          alert(
+            "That's the end of my little poem... but never the end of my love."
+          );
+        }
+      }
+    </script>
+  </body>
+</html>
